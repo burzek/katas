@@ -18,6 +18,7 @@
         <module>AdventOfCode2019</module>
         <module>AdventOfCode2020</module>
         <module>AdventOfCode2023</module>
+        <module>AdventOfCode2026</module>
     </modules>
 
     <dependencies>
@@ -35,8 +36,8 @@
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>2.5.1</version>
                 <configuration>
-                    <source>1.8</source>
-                    <target>1.8</target>
+                    <source>14</source>
+                    <target>14</target>
                 </configuration>
             </plugin>
         </plugins>
